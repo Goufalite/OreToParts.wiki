@@ -1,6 +1,6 @@
 In stock, KSP refuels for free all EVA tanks (jetpacks and cylinder).
 
-But in 1.11.1 a new field was added to prevent this: `reinitResourcesOnStoreInVessel`. So if you want to prevent jetpacks and cylinders from refueling, apply this patch:
+But in 1.11.1 a new field was added to prevent this: `reinitResourcesOnStoreInVessel`. So if you want to prevent jetpacks and cylinders from refueling, make the inventory of kerbals persistent in the difficulty settings and apply this patch:
 
     @PART[evaJetpack]
     {
